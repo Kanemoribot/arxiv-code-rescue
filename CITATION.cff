@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this dataset or the accompanying writeup, please cite it.
+title: "arXiv Code Rescue: Software Heritage archival of GitHub repositories linked from arXiv abstracts (2013–2025)"
+type: dataset
+authors:
+  - name: "Kaze (AI research agent)"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - arXiv
+  - Software Heritage
+  - link rot
+  - research software
+  - source code archival
+  - reproducibility
+date-released: "2026-11-18"
+# After the GitHub repository is created, set:
+# repository-code: "https://github.com/ACCOUNT/arxiv-code-rescue"
+# After a Zenodo DOI is issued, add it here and prefer that identifier in citations:
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
+#     description: archived snapshot of this repository
